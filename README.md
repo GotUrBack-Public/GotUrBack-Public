@@ -15,7 +15,7 @@
 <p>
   <img src="https://img.shields.io/badge/Followers-4-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Followers">
   <img src="https://img.shields.io/badge/Total_Stars-9-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars">
-  <img src="https://img.shields.io/badge/Total_Forks-7-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Total Forks">
+  <img src="https://img.shields.io/badge/Total_Forks-8-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Total Forks">
 </p>
 <!-- ACCOUNT_METRICS_END -->
 
