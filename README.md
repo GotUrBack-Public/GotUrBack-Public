@@ -13,7 +13,7 @@
 
 <!-- ACCOUNT_METRICS_START -->
 <p>
-  <img src="https://img.shields.io/badge/Followers-6-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Followers">
+  <img src="https://img.shields.io/badge/Followers-5-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Followers">
   <img src="https://img.shields.io/badge/Total_Stars-113-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Total Stars">
   <img src="https://img.shields.io/badge/Total_Forks-49-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Total Forks">
 </p>
